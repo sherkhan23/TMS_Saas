@@ -12,8 +12,14 @@
 3. php artisan key:generate
 
 4. php artisan migrate
-(ну там по .env ностройте сперва, потом все шик будет)
-
+(ну там по .env настройте сперва, потом все шик будет)
+   DB_CONNECTION=psql
+   DB_HOST=127.0.0.1
+   DB_PORT=3306
+   DB_DATABASE=tms_saas
+   DB_USERNAME=root
+   DB_PASSWORD=
+5. 
 5. php artisan serve
 
 6. php artisan queue:work
